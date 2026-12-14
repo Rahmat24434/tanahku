@@ -16,6 +16,8 @@ SAUDARA = [
     ("https://rahmat24434.github.io/cvku/", "CVku", "Buat CV ATS dan surat lamaran"),
     ("https://rahmat24434.github.io/siapcpns/", "SiapCPNS", "Latihan soal dan simulasi CAT"),
     ("https://rahmat24434.github.io/psikotesku/", "Psikotesku", "Latihan psikotes Kraepelin dan Pauli"),
+    ("https://rahmat24434.github.io/pangkatku/", "Pangkatku", "Angka kredit, kenaikan pangkat, dan pensiun PNS"),
+    ("https://rahmat24434.github.io/bendaharaku/", "Bendaharaku", "Hitung pajak belanja dan honorarium"),
 ]
 SUMBER_SATUAN = [
     ("Kumparan (99.co): satuan ukur tanah lokal dan internasional", "https://kumparan.com/99co/cara-mengukur-tanah-berdasarkan-satuan-lokal-dan-internasional-1553761692512921269"),
