@@ -286,6 +286,7 @@ def h_privasi(akar):
 <li>Semua hitungan berjalan di perangkatmu. Ukuran tanah dan harga tidak dikirim ke server.</li>
 <li>Ukuran terakhir dan nilai satuan yang kamu ubah disimpan di penyimpanan peramban perangkatmu agar tidak hilang saat halaman dibuka lagi.</li>
 <li>Situs ini dihosting di GitHub Pages, yang dapat mencatat alamat IP pengunjung untuk keamanan layanannya.</li>
+<li>Untuk mengetahui jumlah pengunjung dan fitur yang paling sering dipakai, situs ini mencatat statistik anonim lewat GoatCounter tanpa cookie: alamat halaman, situs perujuk, jenis peramban, lebar layar, dan perkiraan negara (alamat IP tidak disimpan). Isian, berkas, dan hasil tidak ikut dikirim.</li>
 </ul></section>"""
     return {"slug": "privasi/", "judul": "Privasi | Tanahku", "desk": "Hitungan Tanahku berjalan di perangkatmu dan tidak dikirim ke server.",
             "jenis": "artikel", "alat": kepala_artikel("Privasi", "Ringkas: hitunganmu tetap di perangkatmu."), "isi": isi}
