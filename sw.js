@@ -1,5 +1,5 @@
 // Service worker Tanahku: dibuat oleh _src/build.py dari _src/sw.template.js
-const VERSI = '7969049ce3';
+const VERSI = '7969049ce3s';
 const CACHE = 'tanahku-' + VERSI;
 const INTI = ["./", "assets/css/style.css?v=efd3b1cae2", "assets/img/favicon.svg", "manifest.webmanifest", "assets/js/satuan.js?v=6d44f0663d", "assets/js/bidang.js?v=dbfeac2f87", "assets/js/app.js?v=68d42a3b47", "assets/fonts/barlow-latin-400-normal.woff2", "assets/fonts/barlow-latin-500-normal.woff2", "assets/fonts/barlow-latin-600-normal.woff2", "assets/fonts/barlow-semi-condensed-latin-600-normal.woff2", "assets/fonts/barlow-semi-condensed-latin-700-normal.woff2"];
 const lingkup = new URL(self.registration.scope);
