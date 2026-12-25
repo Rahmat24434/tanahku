@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
-"""Membangun situs statis Tanahku (GitHub Pages: rahmat24434.github.io/tanahku/).
+"""Membangun situs statis Tanahku (GitHub Pages: urusanku.id/tanahku/).
 Jalankan dari akar repo:  python3 _src/build.py
 """
 import hashlib, html, json, os, re, datetime
 
 AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITUS = "https://rahmat24434.github.io/tanahku/"
+SITUS = "https://urusanku.id/tanahku/"
 SAWERIA = "https://saweria.co/raditsalju"
 HARI_INI = datetime.date.today().isoformat()
 SAUDARA = [
-    ("https://rahmat24434.github.io/suratku/", "Suratku", "Surat kuasa, kuitansi, dan nota siap cetak"),
-    ("https://rahmat24434.github.io/hitungku/", "Hitungku", "Kalkulator gaji, PPh 21, dan THR"),
-    ("https://rahmat24434.github.io/alatku/", "Alatku", "Kompres PDF dan foto, ubah ukuran gambar"),
-    ("https://rahmat24434.github.io/pasfotoku/", "PasFotoku", "Ganti latar pas foto merah atau biru"),
-    ("https://rahmat24434.github.io/cvku/", "CVku", "Buat CV ATS dan surat lamaran"),
-    ("https://rahmat24434.github.io/siapcpns/", "SiapCPNS", "Latihan soal dan simulasi CAT"),
-    ("https://rahmat24434.github.io/psikotesku/", "Psikotesku", "Latihan psikotes Kraepelin dan Pauli"),
-    ("https://rahmat24434.github.io/pangkatku/", "Pangkatku", "Angka kredit, kenaikan pangkat, dan pensiun PNS"),
-    ("https://rahmat24434.github.io/bendaharaku/", "Bendaharaku", "Hitung pajak belanja dan honorarium"),
+    ("https://urusanku.id/suratku/", "Suratku", "Surat kuasa, kuitansi, dan nota siap cetak"),
+    ("https://urusanku.id/hitungku/", "Hitungku", "Kalkulator gaji, PPh 21, dan THR"),
+    ("https://urusanku.id/alatku/", "Alatku", "Kompres PDF dan foto, ubah ukuran gambar"),
+    ("https://urusanku.id/pasfotoku/", "PasFotoku", "Ganti latar pas foto merah atau biru"),
+    ("https://urusanku.id/cvku/", "CVku", "Buat CV ATS dan surat lamaran"),
+    ("https://urusanku.id/siapcpns/", "SiapCPNS", "Latihan soal dan simulasi CAT"),
+    ("https://urusanku.id/psikotesku/", "Psikotesku", "Latihan psikotes Kraepelin dan Pauli"),
+    ("https://urusanku.id/pangkatku/", "Pangkatku", "Angka kredit, kenaikan pangkat, dan pensiun PNS"),
+    ("https://urusanku.id/bendaharaku/", "Bendaharaku", "Hitung pajak belanja dan honorarium"),
 ]
 SUMBER_SATUAN = [
     ("Kumparan (99.co): satuan ukur tanah lokal dan internasional", "https://kumparan.com/99co/cara-mengukur-tanah-berdasarkan-satuan-lokal-dan-internasional-1553761692512921269"),
